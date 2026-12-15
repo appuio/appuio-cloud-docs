@@ -24,6 +24,44 @@ All other pods are considered `NotTerminating`.
 
 See the Kubernetes https://kubernetes.io/docs/concepts/policy/resource-quotas[Resource Quotas] documentation for more details on how Kubernetes Resource Quotas work.
 
+[#default-values]
+=== Default values
+
+Unless a namespace has an individual quota, these are the values per namespace, as defined in the https://github.com/appuio/component-appuio-cloud/blob/6d6e4dd5720a3d60ada8014ad8d636fa74267913/class/defaults.yml#L210-L256[default quota definition]:
+
+[cols="2,1,1",options="header"]
+|===
+|Resource
+|`organization-compute` (`NotTerminating` pods)
+|`organization-compute-terminating` (`Terminating` pods)
+
+|CPU requests
+|4
+|500m
+
+|Memory requests
+|4Gi
+|2Gi
+
+|CPU limits
+|8
+|4
+
+|Memory limits
+|20Gi
+|4Gi
+
+|Pods
+|45
+|5
+|===
+
+`organization-objects` limits each namespace to 10 persistent volume claims and 1000Gi of storage requests in total, of which at most 25Gi each on `cephfs-fspool-cluster` and `rbd-storagepool-cluster`.
+An organization can have at most 25 namespaces.
+
+A zone can override these defaults.
+Use the `oc` commands in <<_checking_the_quota_and_limit_values>> to see the values that apply to your namespace.
+
 TIP: If the default quotas block you from running your application, please contact xref:contact.adoc[{product} support].
 
 == Resource Limits and Defaults
@@ -88,4 +126,4 @@ oc -n $mynamespace describe limits organization <3>
 +
 TIP: The `oc describe quota` command also shows you how much of each quota you're currently consuming (column "Used").
 
-* Check the default values in the https://github.com/appuio/component-appuio-cloud/blob/master/class/defaults.yml#L206[Commodore Component for APPUiO Cloud]
+* Check the default values in the https://github.com/appuio/component-appuio-cloud/blob/master/class/defaults.yml[Commodore Component for APPUiO Cloud]
