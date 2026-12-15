@@ -62,6 +62,8 @@ An organization can have at most 25 namespaces.
 A zone can override these defaults.
 Use the `oc` commands in <<_checking_the_quota_and_limit_values>> to see the values that apply to your namespace.
 
+If you need a higher quota, contact xref:contact.adoc[{product} support].
+
 TIP: If the default quotas block you from running your application, please contact xref:contact.adoc[{product} support].
 
 == Resource Limits and Defaults
