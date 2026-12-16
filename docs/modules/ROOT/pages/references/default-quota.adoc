@@ -56,13 +56,12 @@ Unless a namespace has an individual quota, these are the values per namespace, 
 |5
 |===
 
-`organization-objects` limits each namespace to 10 persistent volume claims and 1000Gi of storage requests in total, of which at most 25Gi each on `cephfs-fspool-cluster` and `rbd-storagepool-cluster`.
+Of the `organization-objects` quota, this page lists only the storage values: it limits each namespace to 10 persistent volume claims and 1000Gi of storage requests in total, of which at most 25Gi each on `cephfs-fspool-cluster` and `rbd-storagepool-cluster`.
+It also caps the number of objects such as ConfigMaps, Secrets, and Services; use `oc describe quota organization-objects` to see those limits.
 An organization can have at most 25 namespaces.
 
 A zone can override these defaults.
 Use the `oc` commands in <<_checking_the_quota_and_limit_values>> to see the values that apply to your namespace.
-
-If you need a higher quota, contact xref:contact.adoc[{product} support].
 
 TIP: If the default quotas block you from running your application, please contact xref:contact.adoc[{product} support].
 
