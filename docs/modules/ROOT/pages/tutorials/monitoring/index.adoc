@@ -63,7 +63,7 @@ GRAFANA_PROJECT=xxxxx-grafana
 PUSHOVER_USER_KEY=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 PUSHOVER_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 --
-<1> You can use other APPUiO Zones too. See https://portal.appuio.cloud/zones for a list of alternatives.
+<1> You can use other APPUiO Zones too. See xref:references/zones.adoc[] for a list of alternatives.
 
 == Deploy the Fortune in Go Application
 
