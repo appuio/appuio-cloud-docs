@@ -1,0 +1,35 @@
+= Zones
+
+An {zone} is one highly available OpenShift cluster in one data center of one cloud provider.
+{product} runs in the zones below, both in Switzerland.
+Your workloads and their persistent volumes run in the zone where you create the project.
+
+Each zone is a separate cluster: nothing is replicated between zones.
+To run an application in more than one zone, deploy it to each zone.
+
+The https://portal.appuio.cloud/zones[zone listing in the portal] shows the same zones with their node classes and memory-to-CPU ratio.
+
+== cloudscale.ch - LPG 2
+
+[horizontal]
+Zone ID:: `cloudscale-lpg-2`
+Provider:: https://www.cloudscale.ch[cloudscale.ch]
+Location:: Lupfig (AG), Switzerland
+Web console:: https://console.cloudscale-lpg-2.appuio.cloud
+Kubernetes API:: `https://api.cloudscale-lpg-2.appuio.cloud:6443`
+Default app domain:: `apps.cloudscale-lpg-2.appuio.cloud`
+CNAME target:: `cname.cloudscale-lpg-2.appuio.cloud`
+Node classes:: xref:references/node-classes.adoc[flex (default) and plus]
+
+== Exoscale - CH-GVA-2 0
+
+[horizontal]
+Zone ID:: `exoscale-ch-gva-2-0`
+Provider:: https://www.exoscale.com[Exoscale], zone `ch-gva-2`
+Location:: Geneva (GE), Switzerland
+Web console:: https://console.exoscale-ch-gva-2-0.appuio.cloud
+Kubernetes API:: `https://api.exoscale-ch-gva-2-0.appuio.cloud:6443`
+Default app domain:: `apps.exoscale-ch-gva-2-0.appuio.cloud`
+CNAME target:: `cname.exoscale-ch-gva-2-0.appuio.cloud`
+
+See xref:how-to/getting-a-certificate.adoc[] on how to point your own domain at a zone with the CNAME target.
