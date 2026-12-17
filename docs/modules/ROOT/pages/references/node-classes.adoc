@@ -4,7 +4,7 @@ Some zones of {product} provide a set of two more node classes.
 A node class is a group of nodes having a distinct set of specifications.
 Those nodes can be optimized for compute, memory, or cost, or they could offer special features like GPU support.
 
-The node classes available on a zone are indicated on https://portal.appuio.cloud/zones[the zone listing].
+The node classes available on a zone are indicated on xref:references/zones.adoc[the zone listing].
 
 See xref:how-to/choose-node-class.adoc[] on how to schedule your workload on a specific node class.
 

@@ -118,7 +118,7 @@ spec:
     - [YOUR_USERNAME]-fortune-go.apps.[YOUR_CHOSEN_ZONE].appuio.cloud
     secretName: fortune-go-cert
 --
-<1> Remember to customize the parts marked as `[YOUR_USERNAME]` and `[YOUR_CHOSEN_ZONE]` to your liking (and according to the https://portal.appuio.cloud/zones[Zones documentation page]).
+<1> Remember to customize the parts marked as `[YOUR_USERNAME]` and `[YOUR_CHOSEN_ZONE]` to your liking (and according to the xref:references/zones.adoc[Zones documentation page]).
 
 include::partial$url-length-warning.adoc[]
 
@@ -152,8 +152,8 @@ oc sa get-token github-actions
 +
 .. `REGISTRY_USERNAME`: Should be `github-actions`.
 .. `REGISTRY_PASSWORD`: The token you copied in the previous step, corresponding to the `github-actions` service account.
-.. `REGISTRY_URL`: The URL to the "Integrated Cluster Registry Domain" in your chosen {product} zone, as defined in the https://portal.appuio.cloud/zones[Zones page in the {product} Portal].
-.. `OPENSHIFT_URL`: The URL to the "Kubernetes API endpoint" in your chosen {product} zone, as defined in the https://portal.appuio.cloud/zones[Zones page in the {product} Portal].
+.. `REGISTRY_URL`: The URL to the "Integrated registry" of your chosen {product} zone, as defined in the xref:references/zones.adoc[zones reference].
+.. `OPENSHIFT_URL`: The URL to the "Kubernetes API" of your chosen {product} zone, as defined in the xref:references/zones.adoc[zones reference].
 .. `OPENSHIFT_PROJECT`: The name of the project you created at the beginning of this guide, which should be `[YOUR_USERNAME]-fortune-go`.
 
 image::how-to/github-actions-secrets.png[]

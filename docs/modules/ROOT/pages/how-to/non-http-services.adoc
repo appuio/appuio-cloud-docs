@@ -2,7 +2,7 @@
 
 Accessing a TCP or UDP service directly, not using the provided OpenShift router but via the route object is possible, thanks to services of type LoadBalancer.
 
-WARNING: The explanation below only works on the https://portal.appuio.cloud/zones/cloudscale-lpg-2[cloudscale.ch - LPG 2] region of APPUiO Cloud.
+WARNING: The explanation below only works on the xref:references/zones.adoc#cloudscale-lpg-2[cloudscale.ch - LPG 2] region of APPUiO Cloud.
 
 Deploy a sample TCP service, in this case an https://gitlab.com/vshn/demos/demo-irc-openshift[IRC chat server]:
 
@@ -71,7 +71,7 @@ spec:
 
 TIP: See the https://docs.cilium.io/en/latest/security/policy/[Cilium Network Policy documentation] for a detailed overview of what configuration options are available with `CiliumNetworkPolicy`.
 
-On the https://portal.appuio.cloud/zones/cloudscale-lpg-2[cloudscale.ch - LPG 2] zone, the cluster automatically assigns a unique external IPv4 address to this service. To see which IPv4 address has been assigned, go to the OpenShift Web Console and navigate to "Networking/Services." The IP is displayed in the field "External IP."
+On the xref:references/zones.adoc#cloudscale-lpg-2[cloudscale.ch - LPG 2] zone, the cluster automatically assigns a unique external IPv4 address to this service. To see which IPv4 address has been assigned, go to the OpenShift Web Console and navigate to "Networking/Services." The IP is displayed in the field "External IP."
 
 Using the CLI is also possible:
 
