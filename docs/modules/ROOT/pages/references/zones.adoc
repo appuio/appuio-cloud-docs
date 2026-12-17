@@ -7,7 +7,7 @@ Your workloads and their persistent volumes run in the zone where you create the
 Each zone is a separate cluster: nothing is replicated between zones.
 To run an application in more than one zone, deploy it to each zone.
 
-The https://portal.appuio.cloud/zones[zone listing in the portal] shows the same zones with their node classes and memory-to-CPU ratio.
+The https://portal.appuio.cloud/zones[zone listing in the portal] shows the same zones.
 
 [#cloudscale-lpg-2]
 == cloudscale.ch - LPG 2
@@ -22,6 +22,7 @@ Integrated registry:: `registry.cloudscale-lpg-2.appuio.cloud`
 Default app domain:: `apps.cloudscale-lpg-2.appuio.cloud`
 CNAME target:: `cname.cloudscale-lpg-2.appuio.cloud`
 Node classes:: xref:references/node-classes.adoc[flex (default) and plus]
+Memory-to-CPU ratio:: 4096 MiB per core, see xref:explanation/fair-use-policy.adoc[]
 
 [#exoscale-ch-gva-2-0]
 == Exoscale - CH-GVA-2 0
@@ -36,5 +37,6 @@ Integrated registry:: `registry.exoscale-ch-gva-2-0.appuio.cloud`
 Default app domain:: `apps.exoscale-ch-gva-2-0.appuio.cloud`
 CNAME target:: `cname.exoscale-ch-gva-2-0.appuio.cloud`
 Node classes:: one node class; flex and plus exist only in the cloudscale.ch zone
+Memory-to-CPU ratio:: 5086 MiB per core, see xref:explanation/fair-use-policy.adoc[]
 
 See xref:how-to/getting-a-certificate.adoc[] on how to point your own domain at a zone with the CNAME target.

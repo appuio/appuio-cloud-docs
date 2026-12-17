@@ -15,7 +15,7 @@ We set a limit on the amount of CPU you can consume per namespace to protect the
 See the xref:references/default-quota.adoc[Default Quota] documentation for details.
 
 We currently bill CPU usage or reservations which exceed the fair use ratio determined by the {product} zone's underlying compute resources.
-The fair use memory to CPU ratio for each zone is listed in the https://portal.appuio.cloud/zones[{product} portal].
+The fair use memory to CPU ratio for each zone is listed in the xref:references/zones.adoc[zones reference].
 See https://products.docs.vshn.ch/products/appuio/cloud/pricing.html[{product} pricing] for details.
 
 == Storage
