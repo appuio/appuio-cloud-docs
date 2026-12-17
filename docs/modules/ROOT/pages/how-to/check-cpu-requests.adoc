@@ -147,7 +147,7 @@ Finally, you can calculate the memory-per-core ratio for the project by dividing
 
 == Resolution
 
-* Make sure your deployments (and other resources which create workloads) configure CPU and memory requests which result in your workload using at least the displayed minimum memory CPU ratio for your zone in https://portal.appuio.cloud/zones[the portal].
+* Make sure your deployments (and other resources which create workloads) configure CPU and memory requests which result in your workload using at least the displayed minimum memory CPU ratio for your zone in the xref:references/zones.adoc[zones reference].
 
 To adjust the ratio of your workload to be at or above the displayed ratio you can:
 

@@ -1,6 +1,7 @@
 .About
 * https://status.appuio.cloud[Status^]
 * https://portal.appuio.cloud[Portal^]
+* xref:references/zones.adoc[]
 * xref:contact.adoc[Contact]
 * https://discuss.appuio.cloud/[Community Discussions^]
 * https://community.appuio.ch/[Community Chat^]

@@ -37,7 +37,7 @@ For a production ready service, we recommend the following parts to be implement
 // tag::step1[]
 == Step 1: Create a Project
 
-IMPORTANT: All the following steps are currently only working on the https://portal.appuio.cloud/zones/exoscale-ch-gva-2-0[Exoscale {zone}] because of the Application Catalog service availability.
+IMPORTANT: All the following steps are currently only working on the xref:references/zones.adoc#exoscale-ch-gva-2-0[Exoscale {zone}] because of the Application Catalog service availability.
 
 include::partial$login-in-terminal.adoc[]
 
