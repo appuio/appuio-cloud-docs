@@ -31,5 +31,6 @@ Web console:: https://console.exoscale-ch-gva-2-0.appuio.cloud
 Kubernetes API:: `https://api.exoscale-ch-gva-2-0.appuio.cloud:6443`
 Default app domain:: `apps.exoscale-ch-gva-2-0.appuio.cloud`
 CNAME target:: `cname.exoscale-ch-gva-2-0.appuio.cloud`
+Node classes:: one node class; flex and plus exist only in the cloudscale.ch zone
 
 See xref:how-to/getting-a-certificate.adoc[] on how to point your own domain at a zone with the CNAME target.
