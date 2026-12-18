@@ -82,7 +82,10 @@ spec:
 == Network Namespace Isolation
 
 [.lead]
-On most Kubernetes clusters, including OpenShift, all pods can communicate with each other through the clusters internal network. APPUiO by default, only allows this for pods within the same namespace. https://kubernetes.io/docs/concepts/services-networking/network-policies/[Network Policies] must be used to allow incomming trafic from other namespaces. Incomming trafic from ingress is always allowed.
+On most Kubernetes clusters, including OpenShift, all pods can communicate with each other through the cluster's internal network.
+APPUiO, by default, only allows this for pods within the same namespace.
+https://kubernetes.io/docs/concepts/services-networking/network-policies/[Network Policies] must be used to allow incoming traffic from other namespaces.
+Incoming traffic from ingress is always allowed.
 
 Upon Namespace/Project creation, APPUiO will provision some default NetworkPolicies that ensure that
 
